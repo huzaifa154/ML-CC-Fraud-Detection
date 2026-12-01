@@ -1,0 +1,25 @@
+{
+  "model": "xgboost",
+  "selection_metric": "validation PR-AUC (average precision)",
+  "parsimony_rule": "simplest configuration within 0.005 PR-AUC of the best",
+  "seed": 42,
+  "quick_run": false,
+  "max_depth": 6,
+  "learning_rate": 0.1,
+  "n_estimators": 298,
+  "scale_pos_weight": 1.0,
+  "validation_pr_auc": 0.8294,
+  "best_validation_pr_auc_in_grid": 0.8294,
+  "grid": {
+    "max_depth": [
+      3,
+      4,
+      6
+    ],
+    "learning_rate": [
+      0.05,
+      0.1
+    ]
+  },
+  "rounds_chosen_by": "early stopping, patience 100, max 3000, on a stratified 15% holdout of train"
+}
