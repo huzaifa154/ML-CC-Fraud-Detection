@@ -1,0 +1,24 @@
+{
+  "model": "random_forest",
+  "selection_metric": "validation PR-AUC (average precision)",
+  "parsimony_rule": "simplest configuration within 0.005 PR-AUC of the best",
+  "seed": 42,
+  "quick_run": false,
+  "n_estimators": 100,
+  "max_depth": 16,
+  "class_weight": null,
+  "validation_pr_auc": 0.8168,
+  "best_validation_pr_auc_in_grid": 0.8209,
+  "grid": {
+    "max_depth": [
+      8,
+      16,
+      "unlimited"
+    ],
+    "n_estimators": [
+      100,
+      300,
+      500
+    ]
+  }
+}
